@@ -17,5 +17,4 @@ If you use this platform in your research, please cite:
 
 ## Links
 
-- GitLab (development): [ebi-measure/impedance-measurement-system-host-apps](https://gitlab.com/ebi-measure/impedance-measurement-system-host-apps)
 - Contact: [andrei.krivoshei@taltech.ee](mailto:andrei.krivoshei@taltech.ee)
